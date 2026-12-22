@@ -4,7 +4,7 @@
 [![Status: Production Ready](https://img.shields.io/badge/Status-Production%20Ready-green.svg)]()
 [![Platform: Web](https://img.shields.io/badge/Platform-Web-orange.svg)]()
 
-> **Academic Project - Educational Purpose Only**
+> **Prototype - Educational Purpose Only**
 
 > A prototype demonstrating full-stack web development
 
@@ -26,7 +26,7 @@
 
 ⚠️ **This is a prototype for educational purposes only.**
 
-SSPLP is a prototype educational platform demonstrating full-stack web development capabilities. This academic project showcases:
+SSPLP is a prototype educational platform demonstrating full-stack web development capabilities. This project showcases:
 
 - **15 Curriculum-Aligned Subjects**
 - **Offline-First Architecture**
@@ -538,6 +538,4 @@ For support, email support@ssplp.org or open an issue on GitHub.
 
 ---
 
-**Academic Project | Educational Purpose Only**
-
-*Full-Stack Web Development Demonstration*
+**Prototype | Educational Purpose Only**
